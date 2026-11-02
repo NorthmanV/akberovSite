@@ -1,91 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E07CDKGNNY"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-E07CDKGNNY');
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Ruslan Akberov - iOS Developer</title>
+    <title>ruslan - iOS Developer &amp; Notes</title>
     <link rel="stylesheet" href="css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Source+Serif+4:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <header class="header">
-        <nav class="nav">
-            <a href="index.html" class="nav__logo">Ruslan Akberov</a>
-            <ul class="nav__menu" id="nav-menu">
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="apps.html">MOBILE APPS</a></li>
-                <li><a href="blog.html">BLOG</a></li>
-                <li><a href="privacy.html">PRIVACY POLICY</a></li>
-                <li><a href="contacts.html">CONTACTS</a></li>
+        <nav class="nav max-md:px-3 max-md:py-2 max-md:min-h-16" aria-label="Main navigation">
+            <ul class="nav__menu max-md:gap-2">
+                <li><a href="index.html" class="nav__link active inline-flex min-h-11 items-center whitespace-nowrap px-2" aria-current="page">Home</a></li>
+                <li><a href="apps.html" class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2">Mobile Apps</a></li>
+                <li><a href="about.html" class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2">About</a></li>
             </ul>
-            <button class="nav__toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-menu">
-                <i class="fas fa-bars" aria-hidden="true"></i>
-            </button>
         </nav>
     </header>
 
     <main>
-        <section id="home" class="hero">
-            <div class="hero__content">
-                <div class="hero__text">
-                    <div class="hero__greeting">Welcome</div>
-                    <h1>I'm an iOS Developer</h1>
-                    <p>Since 2018, I’ve been crafting native iOS applications across diverse environments — from fast-paced startups to large-scale enterprises. My approach goes beyond writing clean Swift and SwiftUI code: I build complete, user-centric products from concept to App Store launch. Combining technical engineering with expertise in product ownership, UI/UX design, and marketing, I focus on creating apps that deliver real value and seamless user experiences.</p>
-                    <div class="hero__skills">
-                        <div class="skill-item">
-                            <i class="fab fa-swift" aria-hidden="true"></i>
-                            <span>SwiftUI</span>
+        <!-- Author Profile Header -->
+        <section class="author-hero max-md:py-8 max-lg:landscape:py-6">
+            <div class="container">
+                <div class="author-hero__content">
+                    <div class="author-hero__avatar-wrap">
+                        <img src="images/me-400.webp" alt="Ruslan Akberov" class="author-hero__avatar" width="120" height="120" fetchpriority="high">
+                    </div>
+                    <h1 class="author-hero__title">RUSLAN AKBEROV</h1>
+                    <p class="author-hero__bio">
+                        iOS developer based in Saint Petersburg. On this site, I share thoughts about software development, travels, food, and other topics that inspire me.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Posts Section -->
+        <section class="posts-section max-md:py-8 max-lg:landscape:py-6">
+            <div class="container">
+                <h2 class="posts-section__heading">Latest post</h2>
+
+                <!-- Main Featured Post -->
+                <article class="post-card post-card--featured">
+                    <div class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5">
+                        <img src="images/post-1.svg" alt="Building Smooth Native iOS Experiences" class="post-card__image" loading="eager" width="1200" height="675">
+                    </div>
+                    <div class="post-card__body">
+                        <div class="post-card__tag-wrap">
+                            <span class="post-tag">IOS DEVELOPMENT</span>
                         </div>
-                        <div class="skill-item">
-                            <i class="fas fa-mobile-alt" aria-hidden="true"></i>
-                            <span>UIKit</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-database" aria-hidden="true"></i>
-                            <span>SwiftData</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-code-branch" aria-hidden="true"></i>
-                            <span>Concurrency</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-stream" aria-hidden="true"></i>
-                            <span>Combine</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-project-diagram" aria-hidden="true"></i>
-                            <span>RxSwift</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-app-store-ios" aria-hidden="true"></i>
-                            <span>App Store Connect</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fab fa-figma" aria-hidden="true"></i>
-                            <span>Figma</span>
-                        </div>
-                        <div class="skill-item">
-                            <i class="fas fa-ad" aria-hidden="true"></i>
-                            <span>Google Ads</span>
+                        <h3 class="post-card__title">
+                            Building Smooth Native iOS Experiences with Modern Swift &amp; SwiftUI
+                        </h3>
+                        <p class="post-card__excerpt">
+                            A deep dive into crafting fluid animations, optimizing state management, and ensuring clean architecture when building modern iOS applications from concept to App Store launch.
+                        </p>
+                        <div class="post-card__meta">
+                            <span class="post-meta__item">
+                                <i class="far fa-calendar-alt" aria-hidden="true"></i> Oct 28, 2026
+                            </span>
+                            <span class="post-meta__item">
+                                <i class="far fa-clock" aria-hidden="true"></i> 04 min read
+                            </span>
                         </div>
                     </div>
-                    <a href="apps.html" class="btn">View My Apps</a>
-                </div>
-                <div class="hero__image">
-                    <picture>
-                        <source type="image/webp" srcset="images/me-400.webp 400w, images/me.webp 800w" sizes="(max-width: 480px) 250px, (max-width: 1060px) 300px, 400px">
-                        <img src="images/me.jpg" alt="Ruslan Akberov" width="400" height="486" fetchpriority="high">
-                    </picture>
+                </article>
+
+                <!-- Grid of Subsequent Posts -->
+                <div class="posts-grid">
+                    <!-- Post 2: Travel -->
+                    <article class="post-card">
+                        <div class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5">
+                            <img src="images/post-2.svg" alt="Weekend Getaway and Architecture" class="post-card__image" loading="lazy" width="800" height="533">
+                        </div>
+                        <div class="post-card__body">
+                            <div class="post-card__tag-wrap">
+                                <span class="post-tag">TRAVEL</span>
+                            </div>
+                            <h3 class="post-card__title">
+                                Weekend Getaway: Exploring Hidden Gems and Architecture
+                            </h3>
+                            <p class="post-card__excerpt">
+                                Reflections on discovering peaceful routes, unexpected historic facades, and the rhythm of northern cities.
+                            </p>
+                            <div class="post-card__meta">
+                                <span class="post-meta__item">
+                                    <i class="far fa-calendar-alt" aria-hidden="true"></i> Nov 01, 2026
+                                </span>
+                                <span class="post-meta__item">
+                                    <i class="far fa-clock" aria-hidden="true"></i> 03 min read
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Post 3: Food & Lifestyle -->
+                    <article class="post-card">
+                        <div class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5">
+                            <img src="images/post-3.svg" alt="Specialty Coffee and Rituals" class="post-card__image" loading="lazy" width="800" height="533">
+                        </div>
+                        <div class="post-card__body">
+                            <div class="post-card__tag-wrap">
+                                <span class="post-tag">FOOD &amp; LIFESTYLE</span>
+                            </div>
+                            <h3 class="post-card__title">
+                                The Pursuit of Great Coffee: Specialty Roasters and Rituals
+                            </h3>
+                            <p class="post-card__excerpt">
+                                Exploring pour-over methods, flavor profiles, and cozy coffee spots that keep my creativity high while coding.
+                            </p>
+                            <div class="post-card__meta">
+                                <span class="post-meta__item">
+                                    <i class="far fa-calendar-alt" aria-hidden="true"></i> Oct 20, 2026
+                                </span>
+                                <span class="post-meta__item">
+                                    <i class="far fa-clock" aria-hidden="true"></i> 05 min read
+                                </span>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -93,10 +128,9 @@
 
     <footer class="footer">
         <div class="container">
-            <p>© 2026. All rights reserved.</p>
+            <p>© 2026 Ruslan Akberov</p>
         </div>
     </footer>
 
-    <script src="js/main.js"></script>
 </body>
-</html> 
+</html>

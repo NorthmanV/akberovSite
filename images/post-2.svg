@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" width="100%" height="100%">
+  <defs>
+    <linearGradient id="travelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a5568" />
+      <stop offset="60%" stop-color="#2d3748" />
+      <stop offset="100%" stop-color="#1a202c" />
+    </linearGradient>
+    <linearGradient id="warmLight" x1="0%" y1="0%" x2="50%" y2="50%">
+      <stop offset="0%" stop-color="#fed7aa" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#c05621" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="533" fill="url(#travelGrad)"/>
+  <rect width="800" height="533" fill="url(#warmLight)"/>
+  
+  <!-- Architectural city silhouettes -->
+  <polygon points="50,533 50,260 140,230 200,260 200,533" fill="#1a202c" opacity="0.6"/>
+  <polygon points="180,533 180,180 230,130 280,180 280,533" fill="#2d3748" opacity="0.75"/>
+  <polygon points="260,533 260,220 380,220 380,533" fill="#171923" opacity="0.9"/>
+  <polygon points="360,533 360,160 410,120 460,160 460,533" fill="#2d3748" opacity="0.7"/>
+  <polygon points="440,533 440,240 560,240 560,533" fill="#1a202c" opacity="0.85"/>
+  <polygon points="540,533 540,190 620,190 620,533" fill="#2d3748" opacity="0.6"/>
+  <polygon points="600,533 600,270 750,270 750,533" fill="#171923" opacity="0.95"/>
+  
+  <circle cx="230" cy="128" r="4" fill="#fbd38d"/>
+  <circle cx="410" cy="118" r="4" fill="#fbd38d"/>
+  
+  <text x="40" y="490" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="600" fill="#ffffff" opacity="0.85" letter-spacing="1">TRAVEL &amp; EXPLORATION</text>
+</svg>
+
