@@ -2,8 +2,18 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E07CDKGNNY"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-E07CDKGNNY');
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>ruslan - iOS Developer &amp; Notes</title>
+    <title>Home</title>
+    <meta name="description" content="Notes from iOS developer Ruslan Akberov on apps, home renovation, and everyday projects.">
+    <link rel="canonical" href="https://akberov.com/">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,86 +52,28 @@
             <div class="container">
                 <h2 class="posts-section__heading">Latest post</h2>
 
-                <!-- Main Featured Post -->
                 <article class="post-card post-card--featured">
-                    <div class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5">
-                        <img src="images/post-1.svg" alt="Building Smooth Native iOS Experiences" class="post-card__image" loading="eager" width="1200" height="675">
-                    </div>
+                    <a href="blog/how-to-track-home-renovation-costs/index.html" class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5" aria-label="Read: How to Track Home Renovation Costs: 6 Ways Compared" tabindex="-1">
+                        <img src="images/renovation-clean-clothes-cover.jpg" alt="A homeowner considering his next steps in an unfinished apartment with renovation materials and tools" class="post-card__image" loading="eager" width="1679" height="937">
+                    </a>
                     <div class="post-card__body">
                         <div class="post-card__tag-wrap">
-                            <span class="post-tag">IOS DEVELOPMENT</span>
+                            <span class="post-tag">Breakdown</span>
                         </div>
                         <h3 class="post-card__title">
-                            Building Smooth Native iOS Experiences with Modern Swift &amp; SwiftUI
+                            <a href="blog/how-to-track-home-renovation-costs/index.html" class="text-zinc-900 no-underline">How to Track Home Renovation Costs: 6 Ways Compared</a>
                         </h3>
-                        <p class="post-card__excerpt">
-                            A deep dive into crafting fluid animations, optimizing state management, and ensuring clean architecture when building modern iOS applications from concept to App Store launch.
-                        </p>
+                        <p class="post-card__excerpt">From notebooks and spreadsheets to chats, task boards, and a dedicated app, explore six ways to track renovation costs, materials, and tasks—and find the mix that works for you.</p>
                         <div class="post-card__meta">
                             <span class="post-meta__item">
-                                <i class="far fa-calendar-alt" aria-hidden="true"></i> Oct 28, 2026
+                                <i class="far fa-calendar-alt" aria-hidden="true"></i> <time datetime="2026-11-02">Nov 2, 2026</time>
                             </span>
                             <span class="post-meta__item">
-                                <i class="far fa-clock" aria-hidden="true"></i> 04 min read
+                                <i class="far fa-clock" aria-hidden="true"></i> 6 min read
                             </span>
                         </div>
                     </div>
                 </article>
-
-                <!-- Grid of Subsequent Posts -->
-                <div class="posts-grid">
-                    <!-- Post 2: Travel -->
-                    <article class="post-card">
-                        <div class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5">
-                            <img src="images/post-2.svg" alt="Weekend Getaway and Architecture" class="post-card__image" loading="lazy" width="800" height="533">
-                        </div>
-                        <div class="post-card__body">
-                            <div class="post-card__tag-wrap">
-                                <span class="post-tag">TRAVEL</span>
-                            </div>
-                            <h3 class="post-card__title">
-                                Weekend Getaway: Exploring Hidden Gems and Architecture
-                            </h3>
-                            <p class="post-card__excerpt">
-                                Reflections on discovering peaceful routes, unexpected historic facades, and the rhythm of northern cities.
-                            </p>
-                            <div class="post-card__meta">
-                                <span class="post-meta__item">
-                                    <i class="far fa-calendar-alt" aria-hidden="true"></i> Nov 01, 2026
-                                </span>
-                                <span class="post-meta__item">
-                                    <i class="far fa-clock" aria-hidden="true"></i> 03 min read
-                                </span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- Post 3: Food & Lifestyle -->
-                    <article class="post-card">
-                        <div class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5">
-                            <img src="images/post-3.svg" alt="Specialty Coffee and Rituals" class="post-card__image" loading="lazy" width="800" height="533">
-                        </div>
-                        <div class="post-card__body">
-                            <div class="post-card__tag-wrap">
-                                <span class="post-tag">FOOD &amp; LIFESTYLE</span>
-                            </div>
-                            <h3 class="post-card__title">
-                                The Pursuit of Great Coffee: Specialty Roasters and Rituals
-                            </h3>
-                            <p class="post-card__excerpt">
-                                Exploring pour-over methods, flavor profiles, and cozy coffee spots that keep my creativity high while coding.
-                            </p>
-                            <div class="post-card__meta">
-                                <span class="post-meta__item">
-                                    <i class="far fa-calendar-alt" aria-hidden="true"></i> Oct 20, 2026
-                                </span>
-                                <span class="post-meta__item">
-                                    <i class="far fa-clock" aria-hidden="true"></i> 05 min read
-                                </span>
-                            </div>
-                        </div>
-                    </article>
-                </div>
             </div>
         </section>
     </main>
