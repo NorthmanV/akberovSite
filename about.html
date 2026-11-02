@@ -22,10 +22,20 @@
     </header>
 
     <main>
-        <section class="about max-md:py-8 max-lg:landscape:py-6">
+        <section class="about max-md:py-8 max-lg:landscape:py-6" aria-label="About Ruslan">
             <div class="container">
-                <div class="about__content max-md:p-6">
-                    <h2>Contacts</h2>
+                <div class="grid grid-cols-1 items-start gap-9 md:grid-cols-2">
+                    <div class="space-y-6 text-zinc-600 text-base leading-relaxed">
+                        <h1 class="font-serif text-4xl font-semibold text-zinc-900">About me</h1>
+                        <p>Hi, I’m Ruslan, an iOS developer based in Saint Petersburg. I’ve been building iOS apps since 2018, working with teams ranging from small startups to large enterprises. These days, I’m focused on creating my own apps.</p>
+                        <p>I enjoy the entire process of bringing an app to life — from the first idea to its release on the App Store. I’m passionate about design and love thinking through how an app should look and work. I’m especially drawn to beautiful, intuitive interfaces, animations, and the small details that make an app a pleasure to use.</p>
+                        <p>Outside of development, I enjoy sports, photography, and playing guitar. I love metal music, and over the past few years, I’ve also taken up padel.</p>
+                        <p>If you’d like to talk about my apps, share an idea, or just have a chat, feel free to reach out using the links below.</p>
+                    </div>
+                    <img src="images/about-ruslan-city.webp" alt="Ruslan Akberov walking along a city street" width="1200" height="1308" fetchpriority="high" class="block h-auto w-full aspect-4/5 rounded-2xl object-cover object-bottom">
+                </div>
+                <section class="mt-12 border-t border-zinc-200 pt-8 text-center" aria-labelledby="contacts-heading">
+                    <h2 id="contacts-heading" class="mb-8 font-serif text-4xl font-semibold">Contacts</h2>
                     <div class="social-links">
                         <a href="https://www.linkedin.com/in/ruslan-akberov-45233794/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn profile">
                             <i class="fab fa-linkedin" aria-hidden="true"></i>
@@ -40,7 +50,7 @@
                             <span>Telegram</span>
                         </a>
                     </div>
-                </div>
+                </section>
             </div>
         </section>
     </main>

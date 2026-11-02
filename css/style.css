@@ -618,6 +618,27 @@ main {
 }
 
 /* Responsive layout utilities placed after component styles. */
+.grid { display: grid; }
+.block { display: block; }
+.items-start { align-items: start; }
+.gap-9 { gap: 2.25rem; }
+.space-y-6 > * + * { margin-top: 1.5rem; }
+.w-full { width: 100%; }
+.h-auto { height: auto; }
+.aspect-4\/5 { aspect-ratio: 4 / 5; }
+.rounded-2xl { border-radius: 1rem; }
+.object-cover { object-fit: cover; }
+.object-bottom { object-position: bottom; }
+.border { border-width: 1px; border-style: solid; }
+.border-zinc-100 { border-color: #f4f4f5; }
+.bg-white { background-color: #ffffff; }
+.p-8 { padding: 2rem; }
+.mb-8 { margin-bottom: 2rem; }
+.font-serif { font-family: var(--font-serif); }
+.text-base { font-size: 1rem; }
+.text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
+.text-zinc-900 { color: #18181b; }
+.leading-relaxed { line-height: 1.625; }
 .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
 .break-words { overflow-wrap: break-word; }
 @media (min-width: 768px) {
