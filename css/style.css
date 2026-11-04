@@ -636,6 +636,8 @@ main {
 .p-8 { padding: 2rem; }
 .mb-8 { margin-bottom: 2rem; }
 .font-serif { font-family: var(--font-serif); }
+.font-spectral-sc { font-family: "Spectral SC", Georgia, serif; }
+.font-bold { font-weight: 700; }
 .text-base { font-size: 1rem; }
 .\[\&_h2\]\:text-\[28px\] h2 { font-size: 28px; }
 .\[\&_h2\]\:mt-\[30px\] h2 { margin-top: 30px; }
@@ -656,10 +658,55 @@ main {
     .max-md\:py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
     .max-md\:py-8 { padding-top: 2rem; padding-bottom: 2rem; }
     .max-md\:text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+    .max-md\:text-\[clamp\(1\.25rem\,6vw\,1\.875rem\)\] { font-size: clamp(1.25rem, 6vw, 1.875rem); }
     .max-md\:leading-\[1\.2\] { line-height: 1.2; }
 }
 @media (max-width: 1023px) and (orientation: landscape) {
     .max-lg\:landscape\:py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+}
+
+/* Tailwind-compatible utilities for the language selector. */
+.relative { position: relative; }
+.absolute { position: absolute; }
+.right-0 { right: 0; }
+.top-full { top: 100%; }
+.z-10 { z-index: 10; }
+.flex { display: flex; }
+.shrink-0 { flex-shrink: 0; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 0.5rem; }
+.mt-2 { margin-top: 0.5rem; }
+.w-44 { width: 11rem; }
+.size-3 { width: 0.75rem; height: 0.75rem; }
+.size-4 { width: 1rem; height: 1rem; }
+.text-\[13px\] { font-size: 13px; line-height: 1rem; }
+.rounded-lg { border-radius: 0.5rem; }
+.rounded-xl { border-radius: 0.75rem; }
+.border-0 { border: 0; }
+.bg-transparent { background-color: transparent; }
+.p-1 { padding: 0.25rem; }
+.px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+.font-inherit { font-family: inherit; }
+.cursor-pointer { cursor: pointer; }
+.shadow-lg { box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); }
+.hover\:bg-zinc-50:hover { background-color: #fafafa; }
+.aria-pressed\:bg-zinc-100[aria-pressed="true"] { background-color: #f4f4f5; }
+@media (min-width: 768px) {
+    .md\:absolute { position: absolute; }
+    .md\:right-6 { right: 1.5rem; }
+}
+@media (max-width: 767px) {
+    .max-md\:absolute { position: absolute; }
+    .max-md\:right-1 { right: 0.25rem; }
+    .max-md\:hidden { display: none; }
+    .max-md\:w-11 { width: 2.75rem; }
+    .max-md\:px-0 { padding-left: 0; padding-right: 0; }
+    .max-md\:gap-2 { gap: 0.5rem; }
+    .max-md\:gap-1 { gap: 0.25rem; }
+    .max-md\:gap-4 { gap: 1rem; }
+    .max-md\:px-1 { padding-left: 0.25rem; padding-right: 0.25rem; }
+    .max-md\:px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .max-md\:text-\[13px\] { font-size: 13px; }
 }
 
 /* Accessibility */

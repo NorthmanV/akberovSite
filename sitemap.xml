@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>https://akberov.com/</loc></url>
+    <url><loc>https://akberov.com/ru/</loc></url>
     <url><loc>https://akberov.com/apps.html</loc></url>
+    <url><loc>https://akberov.com/ru/apps.html</loc></url>
     <url><loc>https://akberov.com/about.html</loc></url>
+    <url><loc>https://akberov.com/ru/about.html</loc></url>
     <url><loc>https://akberov.com/privacy.html</loc></url>
+    <url><loc>https://akberov.com/ru/privacy.html</loc></url>
     <url><loc>https://akberov.com/blog/how-to-track-home-renovation-costs/</loc></url>
+    <url><loc>https://akberov.com/ru/blog/how-to-track-home-renovation-costs/</loc></url>
 </urlset>

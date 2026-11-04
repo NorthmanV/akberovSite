@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-localized-page="home">
 <head>
     <meta charset="UTF-8">
     <!-- Google tag (gtag.js) -->
@@ -11,23 +11,48 @@
         gtag('config', 'G-E07CDKGNNY');
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Home</title>
+    <title>Ruslan Akberov | Home</title>
     <meta name="description" content="Notes from iOS developer Ruslan Akberov on apps, home renovation, and everyday projects.">
     <link rel="canonical" href="https://akberov.com/">
+    <link rel="alternate" hreflang="en" href="https://akberov.com/">
+    <link rel="alternate" hreflang="ru" href="https://akberov.com/ru/">
+    <link rel="alternate" hreflang="x-default" href="https://akberov.com/">
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Source+Serif+4:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="js/language-selector.js" defer></script>
 </head>
 <body>
     <header class="header">
         <nav class="nav max-md:px-3 max-md:py-2 max-md:min-h-16" aria-label="Main navigation">
-            <ul class="nav__menu max-md:gap-[0.6rem]">
-                <li><a href="index.html" class="nav__link active inline-flex min-h-11 items-center whitespace-nowrap px-2" aria-current="page">Home</a></li>
-                <li><a href="apps.html" class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2">Mobile Apps</a></li>
-                <li><a href="about.html" class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2">About</a></li>
+            <ul class="nav__menu max-md:gap-4">
+                <li><a href="index.html" data-home-link class="nav__link active inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]" aria-current="page">Home</a></li>
+                <li><a href="apps.html" data-apps-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]">Mobile Apps</a></li>
+                <li><a href="about.html" data-about-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]">About</a></li>
             </ul>
+            <div class="relative shrink-0 md:absolute md:right-6 max-md:absolute max-md:right-1" data-language-selector>
+                <button type="button" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border-0 bg-white px-3 max-md:w-11 max-md:px-0 font-inherit text-[13px] font-semibold text-zinc-600 cursor-pointer transition-colors hover:bg-zinc-50 hover:text-zinc-900" aria-label="Choose language, English selected" aria-expanded="false" aria-controls="language-options" data-language-toggle>
+                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+                        <path d="M3 12h18"></path>
+                    </svg>
+                    <span class="max-md:hidden" data-language-label>EN</span>
+                    <svg class="size-3 max-md:hidden" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m3 4.5 3 3 3-3"></path>
+                    </svg>
+                </button>
+                <div id="language-options" class="absolute right-0 top-full z-10 mt-2 w-44 rounded-xl border border-zinc-200 bg-white p-1 shadow-lg" role="group" aria-label="Language preview" hidden data-language-options>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="en" aria-pressed="true" data-language-option="EN">
+                        <span>English</span><span aria-hidden="true" data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="ru" aria-pressed="false" data-language-option="РУ">
+                        <span>Русский</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                </div>
+            </div>
         </nav>
     </header>
 
@@ -41,7 +66,7 @@
                     </div>
                     <h1 class="author-hero__title">RUSLAN AKBEROV</h1>
                     <p class="author-hero__bio">
-                        iOS developer based in Saint Petersburg. On this site, I share thoughts about software development, travels, food, and other topics that inspire me.
+                        iOS developer based in Saint Petersburg. On this site, I share thoughts about software development, travels, food, and other topics that interest me.
                     </p>
                 </div>
             </div>
@@ -53,7 +78,7 @@
                 <h2 class="posts-section__heading">Latest post</h2>
 
                 <article class="post-card post-card--featured">
-                    <a href="blog/how-to-track-home-renovation-costs/index.html" class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5" aria-label="Read: How to Track Home Renovation Costs: 6 Ways Compared" tabindex="-1">
+                    <a href="blog/how-to-track-home-renovation-costs/index.html" data-renovation-costs-link class="post-card__media mx-3 mt-3 w-auto rounded-[10px] md:mx-5 md:mt-5" aria-label="Read: How to Track Home Renovation Costs: 6 Ways Compared" tabindex="-1">
                         <img src="images/renovation-clean-clothes-cover.jpg" alt="A homeowner considering his next steps in an unfinished apartment with renovation materials and tools" class="post-card__image" loading="eager" width="1679" height="937">
                     </a>
                     <div class="post-card__body">
@@ -61,7 +86,7 @@
                             <span class="post-tag">Breakdown</span>
                         </div>
                         <h3 class="post-card__title">
-                            <a href="blog/how-to-track-home-renovation-costs/index.html" class="text-zinc-900 no-underline">How to Track Home Renovation Costs: 6 Ways Compared</a>
+                            <a href="blog/how-to-track-home-renovation-costs/index.html" data-renovation-costs-link class="text-zinc-900 no-underline">How to Track Home Renovation Costs: 6 Ways Compared</a>
                         </h3>
                         <p class="post-card__excerpt">From notebooks and spreadsheets to chats, task boards, and a dedicated app, explore six ways to track renovation costs, materials, and tasks—and find the mix that works for you.</p>
                         <div class="post-card__meta">
