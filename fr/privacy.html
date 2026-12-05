@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr" data-localized-page="privacy">
+<head>
+    <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E07CDKGNNY"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-E07CDKGNNY');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Politique de confidentialité — Ruslan Akberov</title>
+    <meta name="description" content="Politique de confidentialité des applications mobiles de Ruslan Akberov : données personnelles, synchronisation iCloud, achats intégrés et services tiers.">
+    <link rel="canonical" href="https://akberov.com/fr/privacy.html">
+    <link rel="alternate" hreflang="en" href="https://akberov.com/privacy.html">
+    <link rel="alternate" hreflang="ru" href="https://akberov.com/ru/privacy.html">
+    <link rel="alternate" hreflang="de" href="https://akberov.com/de/privacy.html">
+    <link rel="alternate" hreflang="es" href="https://akberov.com/es/privacy.html">
+    <link rel="alternate" hreflang="fr" href="https://akberov.com/fr/privacy.html">
+    <link rel="alternate" hreflang="x-default" href="https://akberov.com/privacy.html">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Source+Serif+4:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="../js/language-selector.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav max-md:px-3 max-md:py-2 max-md:min-h-16" aria-label="Navigation principale">
+            <ul class="nav__menu max-md:gap-[0.6rem]">
+                <li><a href="index.html" data-home-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]">Accueil</a></li>
+                <li><a href="apps.html" data-apps-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]">Applications</a></li>
+                <li><a href="about.html" data-about-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]">À propos</a></li>
+            </ul>
+            <div class="relative shrink-0 md:absolute md:right-6 max-md:absolute max-md:right-1" data-language-selector>
+                <button type="button" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border-0 bg-white px-3 max-md:w-11 max-md:px-0 font-inherit text-[13px] font-semibold text-zinc-600 cursor-pointer transition-colors hover:bg-zinc-50 hover:text-zinc-900" aria-label="Choisir la langue, Français sélectionné" aria-expanded="false" aria-controls="language-options" data-language-toggle>
+                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+                        <path d="M3 12h18"></path>
+                    </svg>
+                    <span class="max-md:hidden font-[system-ui]" data-language-label>FR</span>
+                    <svg class="size-3 max-md:hidden" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m3 4.5 3 3 3-3"></path>
+                    </svg>
+                </button>
+                <div id="language-options" class="absolute right-0 top-full z-10 mt-2 w-44 rounded-xl border border-zinc-200 bg-white p-1 shadow-lg" role="group" aria-label="Choisir la langue" hidden data-language-options>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="en" aria-pressed="false" data-language-option="EN">
+                        <span>English</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="ru" aria-pressed="false" data-language-option="РУ">
+                        <span>Русский</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="de" aria-pressed="false" data-language-option="DE">
+                        <span>Deutsch</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="es" aria-pressed="false" data-language-option="ES">
+                        <span>Español</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="fr" aria-pressed="true" data-language-option="FR">
+                        <span>Français</span><span aria-hidden="true" data-language-check>✓</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="privacy-page max-md:py-8 max-lg:landscape:py-6">
+            <div class="container">
+                <div class="privacy__content break-words max-md:p-5">
+                    <h1 class="font-serif font-semibold text-4xl mb-8 max-md:text-3xl">Politique de confidentialité</h1>
+                    <p>Ruslan Akberov (« je », « moi » ou « mon ») exploite les applications mobiles (le « Service »). Cette page vous informe de mes pratiques concernant la collecte, l’utilisation et la divulgation des données personnelles lorsque vous utilisez mon Service.</p>
+
+                    <h3>Collecte et stockage des informations</h3>
+                    <p>Je ne collecte, ne stocke et ne partage aucune de vos informations personnelles sur des serveurs externes m’appartenant ou gérés par mes soins. Vos données restent strictement sur votre appareil et dans votre propre espace de stockage personnel.</p>
+
+                    <h3>Synchronisation des données via iCloud</h3>
+                    <p>Certaines fonctionnalités du Service peuvent utiliser les services CloudKit / iCloud d’Apple pour synchroniser vos données entre vos appareils :</p>
+                    <ul>
+                        <li>Vos données sont enregistrées localement sur votre appareil et dans votre conteneur privé Apple iCloud.</li>
+                        <li>Je n’ai aucun accès aux données personnelles synchronisées via iCloud.</li>
+                        <li>La synchronisation des données est régie par la <a href="https://www.apple.com/fr/legal/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité d’Apple</a>.</li>
+                    </ul>
+
+                    <h3>Achats intégrés et abonnements</h3>
+                    <p>Si vous effectuez des achats intégrés ou souscrivez à des fonctionnalités premium :</p>
+                    <ul>
+                        <li>Toutes les transactions financières et informations de paiement sont traitées de manière sécurisée par Apple via StoreKit et l’App Store.</li>
+                        <li>Je ne collecte et ne conserve ni vos coordonnées bancaires, ni vos numéros de carte, ni vos adresses de facturation.</li>
+                    </ul>
+
+                    <h3>Services tiers</h3>
+                    <p>Le Service s’appuie sur l’infrastructure des frameworks Apple iOS. Je vous invite à consulter la Politique de confidentialité d’Apple pour comprendre comment Apple traite les données au niveau de l’appareil.</p>
+
+                    <h3>Confidentialité des enfants</h3>
+                    <p>Je ne collecte aucune donnée personnelle concernant des enfants. J’encourage vivement les parents et tuteurs légaux à suivre les activités numériques de leurs enfants et à veiller à leur utilisation des applications afin de garantir une expérience sûre.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Ruslan Akberov</p>
+        </div>
+    </footer>
+
+</body>
+</html>
