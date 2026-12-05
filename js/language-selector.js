@@ -1,5 +1,5 @@
 const languageStorageKey = 'preferred-language';
-const supportedLanguages = ['en', 'ru', 'de', 'es', 'fr'];
+const supportedLanguages = ['en', 'ru', 'de', 'es', 'fr', 'it'];
 const languageScript = document.querySelector('script[src$="js/language-selector.js"]');
 const siteRoot = new URL('../', languageScript.src);
 const localizedPage = document.documentElement.dataset.localizedPage;
@@ -16,6 +16,7 @@ const languageSelectionLabels = {
     de: (name) => `Sprache auswählen, ${name} ausgewählt`,
     es: (name) => `Elegir idioma, ${name} seleccionado`,
     fr: (name) => `Choisir la langue, ${name} sélectionné`,
+    it: (name) => `Scegli la lingua, ${name} selezionato`,
 };
 const isLocalizedPage = Object.keys(localizedPagePaths).includes(localizedPage);
 const isLocalizedHome = localizedPage === 'home';
