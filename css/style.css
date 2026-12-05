@@ -687,6 +687,7 @@ main {
 .p-1 { padding: 0.25rem; }
 .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
 .font-inherit { font-family: inherit; }
+.font-\[system-ui\] { font-family: system-ui; }
 .cursor-pointer { cursor: pointer; }
 .shadow-lg { box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); }
 .hover\:bg-zinc-50:hover { background-color: #fafafa; }

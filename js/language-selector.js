@@ -1,24 +1,27 @@
 const languageStorageKey = 'preferred-language';
-const supportedLanguages = ['en', 'ru'];
+const supportedLanguages = ['en', 'ru', 'de'];
 const languageScript = document.querySelector('script[src$="js/language-selector.js"]');
 const siteRoot = new URL('../', languageScript.src);
 const localizedPage = document.documentElement.dataset.localizedPage;
 const localizedPagePaths = {
-    home: { en: '', ru: 'ru/' },
-    apps: { en: 'apps.html', ru: 'ru/apps.html' },
-    about: { en: 'about.html', ru: 'ru/about.html' },
-    privacy: { en: 'privacy.html', ru: 'ru/privacy.html' },
-    'renovation-costs': {
-        en: 'blog/how-to-track-home-renovation-costs/',
-        ru: 'ru/blog/how-to-track-home-renovation-costs/',
-    },
+    home: '',
+    apps: 'apps.html',
+    about: 'about.html',
+    privacy: 'privacy.html',
+    'renovation-costs': 'blog/how-to-track-home-renovation-costs/',
+};
+const languageSelectionLabels = {
+    en: (name) => `Choose language, ${name} selected`,
+    ru: (name) => `Выбрать язык, выбран ${name}`,
+    de: (name) => `Sprache auswählen, ${name} ausgewählt`,
 };
 const isLocalizedPage = Object.keys(localizedPagePaths).includes(localizedPage);
 const isLocalizedHome = localizedPage === 'home';
 const pageLanguage = document.documentElement.lang.split('-')[0];
 
 const getLocalizedPageUrl = (page, language) => {
-    let path = localizedPagePaths[page][language];
+    const languagePrefix = language === 'en' ? '' : `${language}/`;
+    let path = `${languagePrefix}${localizedPagePaths[page]}`;
     // Directory URLs are served by GitHub Pages; explicit files support local previews.
     if (siteRoot.protocol === 'file:' && (!path || path.endsWith('/'))) path += 'index.html';
     return new URL(path, siteRoot);
@@ -51,8 +54,9 @@ const getPreferredLanguage = () => {
     const urlLanguage = new URL(window.location.href).searchParams.get('lang');
     if (supportedLanguages.includes(urlLanguage)) return urlLanguage;
 
-    const browserLanguage = navigator.languages?.[0] || navigator.language || '';
-    return browserLanguage.toLowerCase().split('-')[0] === 'ru' ? 'ru' : 'en';
+    const browserLocale = navigator.languages?.[0] || navigator.language || '';
+    const browserLanguage = browserLocale.toLowerCase().split('-')[0];
+    return supportedLanguages.includes(browserLanguage) ? browserLanguage : 'en';
 };
 
 const savePreferredLanguage = (language) => {
@@ -65,8 +69,9 @@ const savePreferredLanguage = (language) => {
 };
 
 // Only the English home is an automatic entry point. Localized URLs stay explicit.
-if (isLocalizedHome && pageLanguage === 'en' && getPreferredLanguage() === 'ru') {
-    window.location.replace(getPageDestination('ru').href);
+if (isLocalizedHome && pageLanguage === 'en') {
+    const preferredLanguage = getPreferredLanguage();
+    if (preferredLanguage !== 'en') window.location.replace(getPageDestination(preferredLanguage).href);
 }
 
 document.querySelectorAll('[data-language-selector]').forEach((selector) => {
@@ -88,9 +93,8 @@ document.querySelectorAll('[data-language-selector]').forEach((selector) => {
 
         label.textContent = selectedOption.dataset.languageOption;
         const languageName = selectedOption.firstElementChild.textContent;
-        let accessibleLabel = `Choose language, ${languageName} selected`;
-        if (pageLanguage === 'ru') accessibleLabel = `Выбрать язык, выбран ${languageName}`;
-        toggle.setAttribute('aria-label', accessibleLabel);
+        const formatAccessibleLabel = languageSelectionLabels[pageLanguage] ?? languageSelectionLabels.en;
+        toggle.setAttribute('aria-label', formatAccessibleLabel(languageName));
 
         options.forEach((option) => {
             const isSelected = option === selectedOption;
