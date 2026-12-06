@@ -11,9 +11,6 @@ const localizedPagePaths = {
     'renovation-costs': 'blog/how-to-track-home-renovation-costs/',
     'couples-year-in-review': 'blog/year-in-review-for-couples/',
 };
-const localizedPageLanguages = {
-    'couples-year-in-review': ['en', 'ru'],
-};
 const languageSelectionLabels = {
     en: (name) => `Choose language, ${name} selected`,
     ru: (name) => `Выбрать язык, выбран ${name}`,
@@ -26,15 +23,9 @@ const isLocalizedPage = Object.keys(localizedPagePaths).includes(localizedPage);
 const isLocalizedHome = localizedPage === 'home';
 const pageLanguage = document.documentElement.lang.split('-')[0];
 
-const isPageAvailableInLanguage = (page, language) => {
-    const availableLanguages = localizedPageLanguages[page];
-    return !availableLanguages || availableLanguages.includes(language);
-};
-
 const getLocalizedPageUrl = (page, language) => {
-    const targetPage = isPageAvailableInLanguage(page, language) ? page : 'home';
     const languagePrefix = language === 'en' ? '' : `${language}/`;
-    let path = `${languagePrefix}${localizedPagePaths[targetPage]}`;
+    let path = `${languagePrefix}${localizedPagePaths[page]}`;
     // Directory URLs are served by GitHub Pages; explicit files support local previews.
     if (siteRoot.protocol === 'file:' && (!path || path.endsWith('/'))) path += 'index.html';
     return new URL(path, siteRoot);
