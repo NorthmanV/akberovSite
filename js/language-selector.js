@@ -10,6 +10,7 @@ const localizedPagePaths = {
     privacy: 'privacy.html',
     'renovation-costs': 'blog/how-to-track-home-renovation-costs/',
     'couples-year-in-review': 'blog/year-in-review-for-couples/',
+    'replace-infinite-scrolling': 'blog/replace-infinite-scrolling/',
 };
 const languageSelectionLabels = {
     en: (name) => `Choose language, ${name} selected`,
