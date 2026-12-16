@@ -11,6 +11,7 @@ const localizedPagePaths = {
     'renovation-costs': 'blog/how-to-track-home-renovation-costs/',
     'couples-year-in-review': 'blog/year-in-review-for-couples/',
     'replace-infinite-scrolling': 'blog/replace-infinite-scrolling/',
+    'home-server-room-checklist': 'blog/home-server-room-checklist/',
 };
 const languageSelectionLabels = {
     en: (name) => `Choose language, ${name} selected`,

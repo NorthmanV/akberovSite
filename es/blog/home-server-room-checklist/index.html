@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es" data-localized-page="home-server-room-checklist">
+<head>
+    <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E07CDKGNNY"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-E07CDKGNNY');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Lista de comprobación para montar un cuarto de servidores en casa: por dónde empezar y qué no olvidar</title>
+    <meta name="description" content="Lista práctica para preparar un servidor doméstico ordenado: ubicación y ventilación, energía con SAI, armario rack, cableado, hardware básico, copias de seguridad e inventario.">
+    <meta name="author" content="Ruslan Akberov">
+    <link rel="canonical" href="https://akberov.com/es/blog/home-server-room-checklist/">
+    <link rel="alternate" hreflang="en" href="https://akberov.com/blog/home-server-room-checklist/">
+    <link rel="alternate" hreflang="ru" href="https://akberov.com/ru/blog/home-server-room-checklist/">
+    <link rel="alternate" hreflang="de" href="https://akberov.com/de/blog/home-server-room-checklist/">
+    <link rel="alternate" hreflang="es" href="https://akberov.com/es/blog/home-server-room-checklist/">
+    <link rel="alternate" hreflang="fr" href="https://akberov.com/fr/blog/home-server-room-checklist/">
+    <link rel="alternate" hreflang="it" href="https://akberov.com/it/blog/home-server-room-checklist/">
+    <link rel="alternate" hreflang="x-default" href="https://akberov.com/blog/home-server-room-checklist/">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="Ruslan Akberov">
+    <meta property="og:title" content="Lista de comprobación para montar un cuarto de servidores en casa: por dónde empezar y qué no olvidar">
+    <meta property="og:description" content="Lista práctica para preparar un servidor doméstico ordenado: ubicación y ventilación, energía con SAI, armario rack, cableado, hardware básico, copias de seguridad e inventario.">
+    <meta property="og:url" content="https://akberov.com/es/blog/home-server-room-checklist/">
+    <meta property="og:image" content="https://akberov.com/images/home-server-room-checklist-cover.webp">
+    <meta property="og:image:width" content="1344">
+    <meta property="og:image:height" content="756">
+    <meta property="og:image:alt" content="Un hombre conecta un cable de red en un armario de servidores doméstico de pared con switch, panel de parcheo, NAS y SAI en un hueco luminoso junto a la ventana">
+    <meta property="article:published_time" content="2026-12-16">
+    <meta property="article:author" content="https://akberov.com/es/about.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lista de comprobación para montar un cuarto de servidores en casa: por dónde empezar y qué no olvidar">
+    <meta name="twitter:description" content="Lista práctica para preparar un servidor doméstico ordenado: ubicación y ventilación, energía con SAI, armario rack, cableado, hardware básico, copias de seguridad e inventario.">
+    <meta name="twitter:image" content="https://akberov.com/images/home-server-room-checklist-cover.webp">
+    <link rel="stylesheet" href="../../../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Lista de comprobación para montar un cuarto de servidores en casa: por dónde empezar y qué no olvidar",
+    "description": "Lista práctica para preparar un servidor doméstico ordenado: ubicación y ventilación, energía con SAI, armario rack, cableado, hardware básico, copias de seguridad e inventario.",
+    "image": "https://akberov.com/images/home-server-room-checklist-cover.webp",
+    "url": "https://akberov.com/es/blog/home-server-room-checklist/",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://akberov.com/es/blog/home-server-room-checklist/"
+    },
+    "datePublished": "2026-12-16",
+    "inLanguage": "es",
+    "author": {
+        "@type": "Person",
+        "name": "Ruslan Akberov",
+        "url": "https://akberov.com/es/about.html"
+    }
+}
+    </script>
+    <script src="../../../js/language-selector.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav max-md:px-3 max-md:py-2 max-md:min-h-16" aria-label="Navegación principal">
+            <ul class="nav__menu max-md:gap-[0.6rem]">
+                <li><a href="../../index.html" data-home-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]">Inicio</a></li>
+                <li><a href="../../apps.html" data-apps-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]">Aplicaciones</a></li>
+                <li><a href="../../about.html" data-about-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-1 max-md:text-[13px]">Sobre mí</a></li>
+            </ul>
+            <div class="relative shrink-0 md:absolute md:right-6 max-md:absolute max-md:right-1" data-language-selector>
+                <button type="button" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border-0 bg-white px-3 max-md:w-11 max-md:px-0 font-inherit text-[13px] font-semibold text-zinc-600 cursor-pointer transition-colors hover:bg-zinc-50 hover:text-zinc-900" aria-label="Elegir idioma, Español seleccionado" aria-expanded="false" aria-controls="language-options" data-language-toggle>
+                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+                        <path d="M3 12h18"></path>
+                    </svg>
+                    <span class="max-md:hidden font-[system-ui]" data-language-label>ES</span>
+                    <svg class="size-3 max-md:hidden" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m3 4.5 3 3 3-3"></path>
+                    </svg>
+                </button>
+                <div id="language-options" class="absolute right-0 top-full z-10 mt-2 w-44 rounded-xl border border-zinc-200 bg-white p-1 shadow-lg" role="group" aria-label="Elegir idioma" hidden data-language-options>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="en" aria-pressed="false" data-language-option="EN">
+                        <span>English</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="ru" aria-pressed="false" data-language-option="РУ">
+                        <span>Русский</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="de" aria-pressed="false" data-language-option="DE">
+                        <span>Deutsch</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="es" aria-pressed="true" data-language-option="ES">
+                        <span>Español</span><span aria-hidden="true" data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="fr" aria-pressed="false" data-language-option="FR">
+                        <span>Français</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="it" aria-pressed="false" data-language-option="IT">
+                        <span>Italiano</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="about max-md:py-8">
+        <div class="container">
+            <article class="privacy__content max-md:p-5 break-words [&_h2]:text-[28px] [&_h2]:mt-[30px] [&_h3]:text-[20px]" aria-labelledby="article-title">
+                <header class="mb-8">
+                    <p><span class="post-tag">Análisis</span></p>
+                    <h1 id="article-title" class="font-serif text-4xl max-md:text-3xl font-semibold mb-8">Lista de comprobación para montar un cuarto de servidores en casa: por dónde empezar y qué no olvidar</h1>
+                    <p>Por <a href="../../about.html" rel="author">Ruslan Akberov</a> · <time datetime="2026-12-16">16 de diciembre de 2026</time> · 5 min de lectura</p>
+                    <img src="../../../images/home-server-room-checklist-cover.webp" alt="Un hombre conecta un cable de red en un armario de servidores doméstico de pared con switch, panel de parcheo, NAS y SAI en un hueco luminoso junto a la ventana" width="1344" height="756" class="block w-full h-auto rounded-2xl" fetchpriority="high">
+                </header>
+                <p>Tener un pequeño rincón de servidores en casa hace tiempo que dejó de ser cosa exclusiva de administradores de sistemas. Un NAS para el archivo familiar de fotos y copias de seguridad, un servidor de domótica, biblioteca multimedia, videovigilancia, un entorno de pruebas para proyectos personales o tu propia VPN: todo eso pronto deja de caber en la estantería junto al router.</p>
+                <p>Para no tener que rehacer el cableado ni pelear con el sobrecalentamiento después de comprar el equipo, he reunido una lista básica con lo que conviene pensar y preparar antes de montar una instalación doméstica ordenada. No soy un integrador profesional ni un ingeniero de centros de datos. Esta lista es solo mi punto de vista personal y un conjunto de puntos prácticos para poner orden en el hardware de casa, no un estándar técnico estricto.</p>
+
+                <section aria-labelledby="location-ventilation-noise">
+                    <h2 id="location-ventilation-noise" class="leading-[1.111111] max-md:leading-[1.2]">1. Ubicación, ventilación y ruido</h2>
+                    <p>La primera decisión, y la más importante, es dónde irá todo. En un piso se suele elegir un trastero interior, la parte superior de un armario del recibidor, un hueco en el pasillo o una terraza acristalada y aislada (siempre que mantenga una temperatura estable en invierno y verano).</p>
+                    <p>En qué conviene fijarse:</p>
+                    <ul>
+                        <li><strong>Disipación del calor.</strong> Incluso un par de mini-PC, un switch y un NAS dentro de un armario cerrado sin entrada de aire lo convierten en una sauna en pocas horas. Conviene prever al menos rejillas de ventilación pasivas abajo y arriba, y mejor aún, extractores silenciosos.</li>
+                        <li><strong>Ruido.</strong> Los equipos de servidor con ventiladores pequeños de altas revoluciones pueden sonar más que una nevera. Si el armario queda junto al dormitorio, planifica aislamiento acústico desde el inicio u opta por hardware silencioso.</li>
+                        <li><strong>Polvo y humedad.</strong> No coloques los equipos directamente en el suelo (es donde más polvo se acumula) y mantenlos lejos de bajantes de agua si no cuentas con un sensor de fugas.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="power-and-protection">
+                    <h2 id="power-and-protection" class="leading-[1.111111] max-md:leading-[1.2]">2. Alimentación eléctrica y protección frente a cortes</h2>
+                    <p>Incluso un laboratorio doméstico modesto funciona las 24 horas del día, así que conviene tomarse la alimentación en serio:</p>
+                    <ul>
+                        <li><strong>Calcula la carga con margen.</strong> Estima la potencia total de todos los dispositivos previstos y deja al menos un 30–40 % de margen para futuras ampliaciones. Lo ideal es llevar una línea dedicada desde el cuadro eléctrico con su propio magnetotérmico y toma de tierra.</li>
+                        <li><strong>SAI (sistema de alimentación ininterrumpida).</strong> Fundamental para un NAS y servidores con discos duros mecánicos: un corte de luz repentino puede dañar fácilmente el sistema de archivos. Elige un modelo con interfaz USB o de red para que el servidor pueda apagarse de forma ordenada al agotarse la batería.</li>
+                        <li><strong>Distribución de enchufes.</strong> En lugar de encadenar regletas domésticas, instala una buena regleta PDU fijada en el rack o en la pared.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="rack-or-cabinet">
+                    <h2 id="rack-or-cabinet" class="leading-[1.111111] max-md:leading-[1.2]">3. Rack o armario de telecomunicaciones</h2>
+                    <p>En cuanto tienes más de tres dispositivos, el caos de cables es inevitable. Hay tres opciones prácticas:</p>
+                    <ul>
+                        <li><strong>Armario mural de 10" (SOHO)</strong> — formato compacto para el router, un switch pequeño, un panel de parcheo y un par de mini-PC.</li>
+                        <li><strong>Armario mural o de suelo de 19"</strong> — el estándar en el que cabe casi cualquier equipo de red o servidor. Lo más importante: comprueba antes la profundidad del armario contando con los cables de alimentación conectados.</li>
+                        <li><strong>Rack abierto o estantería</strong> — facilita la refrigeración y el acceso a la parte trasera, aunque ofrece menos protección frente al polvo, niños y mascotas.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="network-and-cables">
+                    <h2 id="network-and-cables" class="leading-[1.111111] max-md:leading-[1.2]">4. Red y cableado</h2>
+                    <p>Es mucho más fácil tender el cableado bien una vez que sufrir años de Wi-Fi débil:</p>
+                    <ul>
+                        <li>Lleva el cable del operador (fibra o par trenzado) directamente al punto donde irá el armario de servidores.</li>
+                        <li>Tiende cable de par trenzado (mínimo Cat 5e, mejor Cat 6) hacia los puestos de trabajo, televisores, puntos de acceso y cámaras, y centralízalo todo en un panel de parcheo en el lado del servidor.</li>
+                        <li>Si planeas poner cámaras de vigilancia o puntos de acceso Wi-Fi en el techo, compra desde el principio un switch PoE: la energía viajará por el mismo cable de red, sin fuentes de alimentación extra.</li>
+                        <li>Etiqueta ambos extremos de cada cable desde el primer día. Seis meses después es casi imposible recordar qué latiguillo va al dormitorio infantil y cuál a la cámara de la entrada.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="core-hardware">
+                    <h2 id="core-hardware" class="leading-[1.111111] max-md:leading-[1.2]">5. Equipamiento básico</h2>
+                    <p>El conjunto depende de tus necesidades, pero la base habitual de un servidor doméstico suele ser esta:</p>
+                    <ul>
+                        <li><strong>Router / cortafuegos</strong> — gestiona la salida a internet, la VPN y la segmentación de red (por ejemplo, aislar los dispositivos de domótica en una VLAN aparte).</li>
+                        <li><strong>Switch gestionable</strong> — une todas las tomas de red y el equipamiento.</li>
+                        <li><strong>Almacenamiento (NAS)</strong> — una solución comercial o montada a medida para fotos, documentos, vídeo y copias de seguridad.</li>
+                        <li><strong>Servidor / mini-PC</strong> — para contenedores, máquinas virtuales, Home Assistant y servicios propios. Para casa suelen encajar muy bien los mini-PC de bajo consumo: silenciosos, compactos y apenas generan calor.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="monitoring-security-backups">
+                    <h2 id="monitoring-security-backups" class="leading-[1.111111] max-md:leading-[1.2]">6. Monitorización, seguridad y copias de seguridad</h2>
+                    <ul>
+                        <li><strong>Regla 3-2-1 para datos importantes:</strong> el RAID en un NAS protege frente al fallo de un disco, pero no contra un borrado accidental, ransomware o un incendio. Guarda una copia de lo más valioso en la nube o en un disco externo fuera de casa.</li>
+                        <li><strong>Sensores básicos:</strong> un sensor económico de temperatura y humo (y si hay tuberías cerca, también de fugas) con avisos al móvil cuesta muy poco y da mucha tranquilidad.</li>
+                        <li><strong>Acceso remoto:</strong> no abras puertos de paneles de administración directamente a internet; utiliza una VPN como WireGuard.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="documentation-and-inventory">
+                    <h2 id="documentation-and-inventory" class="leading-[1.111111] max-md:leading-[1.2]">7. Documentación e inventario del hardware</h2>
+                    <p>Mientras en el armario solo hay un router y un NAS, es fácil llevarlo todo en la cabeza. Pero en uno o dos años la infraestructura doméstica se llena de detalles: discos duros de lotes distintos con diferentes fechas de garantía, un switch de repuesto en la estantería, cámaras, componentes, licencias de software compradas y suscripciones periódicas. Cuando algo falla o quieres calcular el coste total de una actualización, acabas rebuscando en el correo y en cajas viejas.</p>
+                    <img src="../../../images/it-asset-tracker-showcase-v1.webp" alt="Dos pantallas de la app IT Asset Tracker en inglés: lista de hardware con estados y ficha de un dispositivo con número de inventario, coste, ubicación y software instalado" width="2400" height="1350" class="block w-full h-auto rounded-2xl mb-8" loading="lazy" decoding="async">
+                    <p>Lo habitual es empezar con una hoja de cálculo en Excel o Google Sheets, y los usuarios más avanzados montan una wiki autoalojada o sistemas como NetBox. Pero si no te apetece mantener un servidor aparte solo para el inventario ni editar tablas enormes a mano, puedes usar aplicaciones móviles y de escritorio ya listas — por ejemplo, para estas tareas creé <a href="https://apps.apple.com/es/app/it-asset-tracker/id6740620717">IT Asset Tracker</a> para iPhone, iPad y Mac. En ella resulta cómodo dar de alta la propia estancia (indicando superficie y potencia eléctrica asignada), vincularle todo el equipo con especificaciones, números de serie, fechas de fin de garantía y coste, y llevar al mismo tiempo la lista de software instalado y licencias. Si hace falta, toda la base de datos se exporta rápidamente a CSV.</p>
+                </section>
+
+                <section aria-labelledby="summary">
+                    <h2 id="summary" class="leading-[1.111111] max-md:leading-[1.2]">En resumen</h2>
+                    <p>Un cuarto de servidores doméstico no tiene por qué parecer un centro de datos desde el primer día: es totalmente normal empezar con poco e ir ampliando el sistema según tus necesidades. Lo esencial es establecer desde el principio un orden básico en alimentación, refrigeración, cableado e inventario; así mantener tu hardware en casa será un disfrute y no un dolor de cabeza.</p>
+                </section>
+
+                <nav class="mt-12 border-t border-zinc-200 pt-8" aria-label="Navegación del artículo">
+                    <a href="../../index.html" data-home-link class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">← Volver a todas las publicaciones</a>
+                </nav>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Ruslan Akberov</p>
+        </div>
+    </footer>
+</body>
+</html>
