@@ -5,14 +5,14 @@ const siteRoot = new URL('../', languageScript.src);
 const localizedPage = document.documentElement.dataset.localizedPage;
 const localizedPagePaths = {
     home: '',
-    apps: 'apps.html',
+    apps: 'apps',
     brainmory: 'brainmory',
-    about: 'about.html',
-    privacy: 'privacy.html',
-    'renovation-costs': 'blog/how-to-track-home-renovation-costs/',
-    'couples-year-in-review': 'blog/year-in-review-for-couples/',
-    'replace-infinite-scrolling': 'blog/replace-infinite-scrolling/',
-    'home-server-room-checklist': 'blog/home-server-room-checklist/',
+    about: 'about',
+    privacy: 'privacy',
+    'renovation-costs': 'blog/how-to-track-home-renovation-costs',
+    'couples-year-in-review': 'blog/year-in-review-for-couples',
+    'replace-infinite-scrolling': 'blog/replace-infinite-scrolling',
+    'home-server-room-checklist': 'blog/home-server-room-checklist',
 };
 const languageSelectionLabels = {
     en: (name) => `Choose language, ${name} selected`,

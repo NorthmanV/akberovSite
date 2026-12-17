@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru" data-localized-page="home-server-room-checklist">
+<head>
+    <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E07CDKGNNY"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-E07CDKGNNY');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Чек-лист подготовки серверной у себя дома: с чего начать и ничего не забыть</title>
+    <meta name="description" content="Базовый чек-лист подготовки домашней серверной: место и вентиляция, электропитание с ИБП, шкаф, сеть, оборудование, бэкапы и учёт железа.">
+    <meta name="author" content="Руслан Акберов">
+    <link rel="canonical" href="https://akberov.com/ru/blog/home-server-room-checklist">
+    <link rel="alternate" hreflang="en" href="https://akberov.com/blog/home-server-room-checklist">
+    <link rel="alternate" hreflang="ru" href="https://akberov.com/ru/blog/home-server-room-checklist">
+    <link rel="alternate" hreflang="de" href="https://akberov.com/de/blog/home-server-room-checklist">
+    <link rel="alternate" hreflang="es" href="https://akberov.com/es/blog/home-server-room-checklist">
+    <link rel="alternate" hreflang="fr" href="https://akberov.com/fr/blog/home-server-room-checklist">
+    <link rel="alternate" hreflang="it" href="https://akberov.com/it/blog/home-server-room-checklist">
+    <link rel="alternate" hreflang="x-default" href="https://akberov.com/blog/home-server-room-checklist">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="Руслан Акберов">
+    <meta property="og:title" content="Чек-лист подготовки серверной у себя дома: с чего начать и ничего не забыть">
+    <meta property="og:description" content="Базовый чек-лист подготовки домашней серверной: место и вентиляция, электропитание с ИБП, шкаф, сеть, оборудование, бэкапы и учёт железа.">
+    <meta property="og:url" content="https://akberov.com/ru/blog/home-server-room-checklist">
+    <meta property="og:image" content="https://akberov.com/images/home-server-room-checklist-cover.webp">
+    <meta property="og:image:width" content="1344">
+    <meta property="og:image:height" content="756">
+    <meta property="og:image:alt" content="Мужчина подключает сетевой кабель в аккуратном домашнем настенном шкафу с коммутатором, патч-панелью, NAS и ИБП в светлой нише у окна">
+    <meta property="article:published_time" content="2026-12-16">
+    <meta property="article:author" content="https://akberov.com/ru/about">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Чек-лист подготовки серверной у себя дома: с чего начать и ничего не забыть">
+    <meta name="twitter:description" content="Базовый чек-лист подготовки домашней серверной: место и вентиляция, электропитание с ИБП, шкаф, сеть, оборудование, бэкапы и учёт железа.">
+    <meta name="twitter:image" content="https://akberov.com/images/home-server-room-checklist-cover.webp">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Чек-лист подготовки серверной у себя дома: с чего начать и ничего не забыть",
+    "description": "Базовый чек-лист подготовки домашней серверной: место и вентиляция, электропитание с ИБП, шкаф, сеть, оборудование, бэкапы и учёт железа.",
+    "image": "https://akberov.com/images/home-server-room-checklist-cover.webp",
+    "url": "https://akberov.com/ru/blog/home-server-room-checklist",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://akberov.com/ru/blog/home-server-room-checklist"
+    },
+    "datePublished": "2026-12-16",
+    "inLanguage": "ru",
+    "author": {
+        "@type": "Person",
+        "name": "Руслан Акберов",
+        "url": "https://akberov.com/ru/about"
+    }
+}
+    </script>
+    <script src="../../js/language-selector.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav max-md:px-3 max-md:py-2 max-md:min-h-16" aria-label="Основная навигация">
+            <ul class="nav__menu max-md:gap-4">
+                <li><a href="../" data-home-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-0 max-md:text-[13px]">Главная</a></li>
+                <li><a href="../apps" data-apps-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-0 max-md:text-[13px]">Приложения</a></li>
+                <li><a href="../about" data-about-link class="nav__link inline-flex min-h-11 items-center whitespace-nowrap px-2 max-md:px-0 max-md:text-[13px]">Обо мне</a></li>
+            </ul>
+            <div class="relative shrink-0 md:absolute md:right-6 max-md:absolute max-md:right-1" data-language-selector>
+                <button type="button" class="inline-flex min-h-11 items-center justify-center gap-2 rounded-md border-0 bg-white px-3 max-md:w-11 max-md:px-0 font-inherit text-[13px] font-semibold text-zinc-600 cursor-pointer transition-colors hover:bg-zinc-50 hover:text-zinc-900" aria-label="Выбрать язык, выбран Русский" aria-expanded="false" aria-controls="language-options" data-language-toggle>
+                    <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+                        <path d="M3 12h18"></path>
+                    </svg>
+                    <span class="max-md:hidden font-[system-ui]" data-language-label>РУ</span>
+                    <svg class="size-3 max-md:hidden" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m3 4.5 3 3 3-3"></path>
+                    </svg>
+                </button>
+                <div id="language-options" class="absolute right-0 top-full z-10 mt-2 w-44 rounded-xl border border-zinc-200 bg-white p-1 shadow-lg" role="group" aria-label="Выбор языка" hidden data-language-options>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="en" aria-pressed="false" data-language-option="EN">
+                        <span>English</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="ru" aria-pressed="true" data-language-option="РУ">
+                        <span>Русский</span><span aria-hidden="true" data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="de" aria-pressed="false" data-language-option="DE">
+                        <span>Deutsch</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="es" aria-pressed="false" data-language-option="ES">
+                        <span>Español</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="fr" aria-pressed="false" data-language-option="FR">
+                        <span>Français</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                    <button type="button" class="flex min-h-11 w-full items-center justify-between rounded-lg border-0 bg-transparent px-3 font-inherit text-sm text-zinc-900 cursor-pointer hover:bg-zinc-50 aria-pressed:bg-zinc-100" lang="it" aria-pressed="false" data-language-option="IT">
+                        <span>Italiano</span><span aria-hidden="true" hidden data-language-check>✓</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="about max-md:py-8">
+        <div class="container">
+            <article class="privacy__content max-md:p-5 break-words [&_h2]:text-[28px] [&_h2]:mt-[30px] [&_h3]:text-[20px]" aria-labelledby="article-title">
+                <header class="mb-8">
+                    <p><span class="post-tag">Разбор</span></p>
+                    <h1 id="article-title" class="font-serif text-4xl max-md:text-3xl font-semibold mb-8">Чек-лист подготовки серверной у себя дома: с чего начать и ничего не забыть</h1>
+                    <p>Автор: <a href="../about" data-about-link rel="author">Руслан Акберов</a> · <time datetime="2026-12-16">16 декабря 2026</time> · 5 минут на чтение</p>
+                    <img src="../../images/home-server-room-checklist-cover.webp" alt="Мужчина подключает сетевой кабель в аккуратном домашнем настенном шкафу с коммутатором, патч-панелью, NAS и ИБП в светлой нише у окна" width="1344" height="756" class="block w-full h-auto rounded-2xl" fetchpriority="high">
+                </header>
+                <p>Домашняя серверная давно перестала быть историей исключительно для системных администраторов. NAS для семейного фотоархива и бэкапов, сервер умного дома, медиатека, видеонаблюдение, тестовый стенд для пет-проектов или собственный VPN — всё это быстро перестаёт помещаться на полке рядом с роутером.</p>
+                <p>Чтобы не переделывать проводку и не бороться с перегревом уже после покупки железа, я собрал базовый чек-лист того, что стоит продумать и подготовить для аккуратной домашней серверной. Я не профессиональный техно-сборщик и не инженер по проектированию ЦОДов. Этот чек-лист — лишь моё личное видение вопроса и набор практических пунктов, которые помогают навести порядок в домашнем железе, а не строгий технический стандарт.</p>
+
+                <section aria-labelledby="location-ventilation-noise">
+                    <h2 id="location-ventilation-noise" class="leading-[1.111111] max-md:leading-[1.2]">1. Место, вентиляция и шум</h2>
+                    <p>Первое и самое важное решение — где всё будет стоять. В квартире чаще всего выбирают кладовку, верхнюю часть шкафа в прихожей, нишу в коридоре или утеплённую лоджию (при условии стабильной температуры зимой и летом).</p>
+                    <p>На что стоит обратить внимание:</p>
+                    <ul>
+                        <li><strong>Отвод тепла.</strong> Даже пара мини-ПК, коммутатор и NAS в закрытом шкафу без притока воздуха за пару часов превращают его в сауну. Лучше предусмотреть хотя бы пассивные вентиляционные решётки снизу и сверху, а в идеале — тихие вытяжные вентиляторы.</li>
+                        <li><strong>Шум.</strong> Серверное оборудование с маленькими высокооборотистыми кулерами может гудеть громче холодильника. Если серверная рядом со спальней, сразу закладывайте шумоизоляцию или ориентируйтесь на тихое железо.</li>
+                        <li><strong>Пыль и влажность.</strong> Не ставьте оборудование на сам пол (там максимум пыли) и держитесь подальше от стояков воды без датчика протечки.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="power-and-protection">
+                    <h2 id="power-and-protection" class="leading-[1.111111] max-md:leading-[1.2]">2. Электропитание и защита от сбоев</h2>
+                    <p>Даже скромный домашний стенд работает 24/7, поэтому к питанию лучше отнестись серьёзно:</p>
+                    <ul>
+                        <li><strong>Посчитайте нагрузку с запасом.</strong> Прикиньте суммарную мощность всех планируемых устройств и оставьте минимум 30–40% запаса на будущее расширение. В идеале — завести в «серверную» отдельную линию от электрощитка со своим автоматом и заземлением.</li>
+                        <li><strong>ИБП (источник бесперебойного питания).</strong> Критически важен для NAS и серверов с жёсткими дисками: внезапное отключение света легко повреждает файловую систему. Выбирайте модель с USB или сетевым интерфейсом, чтобы сервер умел сам корректно выключаться при разряде батареи.</li>
+                        <li><strong>Распределение розеток.</strong> Вместо гирлянды бытовых тройников лучше поставить один качественный блок розеток (PDU) с фиксацией в стойке или на стене.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="rack-or-cabinet">
+                    <h2 id="rack-or-cabinet" class="leading-[1.111111] max-md:leading-[1.2]">3. Стойка или телекоммуникационный шкаф</h2>
+                    <p>Если устройств больше трёх, хаос из проводов неизбежен. Есть три рабочих варианта:</p>
+                    <ul>
+                        <li><strong>Настенный шкаф 10" (SOHO)</strong> — компактный формат для роутера, небольшого коммутатора, патч-панели и пары мини-ПК.</li>
+                        <li><strong>Настенный или напольный шкаф 19"</strong> — стандарт, в который поместится практически любое сетевое и серверное железо. Главное — заранее проверьте глубину шкафа с учётом подключённых кабелей питания.</li>
+                        <li><strong>Открытая стойка или стеллаж</strong> — проще с охлаждением и доступом к задней панели, но хуже защита от пыли, детей и домашних животных.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="network-and-cables">
+                    <h2 id="network-and-cables" class="leading-[1.111111] max-md:leading-[1.2]">4. Сеть и кабели</h2>
+                    <p>Проще один раз проложить кабель аккуратно, чем годами мучиться со слабым Wi-Fi:</p>
+                    <ul>
+                        <li>Заведите кабель провайдера (оптику или витую пару) сразу в точку размещения серверной.</li>
+                        <li>Протяните витую пару (минимум Cat 5e, лучше Cat 6) к рабочим местам, телевизорам, точкам доступа и камерам, а со стороны серверной сведите всё в патч-панель.</li>
+                        <li>Если планируете камеры видеонаблюдения или потолочные Wi-Fi-точки, сразу берите PoE-коммутатор — питание пойдёт по тому же сетевому кабелю, без лишних блоков питания.</li>
+                        <li>Подписывайте кабели с обеих сторон с первого дня. Через полгода вспомнить, какой патч-корд идёт в детскую, а какой на камеру у входа, почти невозможно.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="core-hardware">
+                    <h2 id="core-hardware" class="leading-[1.111111] max-md:leading-[1.2]">5. Базовый набор оборудования</h2>
+                    <p>Набор зависит от задач, но типичный «костяк» домашней серверной выглядит так:</p>
+                    <ul>
+                        <li><strong>Роутер / межсетевой экран</strong> — отвечает за выход в интернет, VPN и разделение сети (например, вынос устройств умного дома в отдельный VLAN).</li>
+                        <li><strong>Управляемый коммутатор</strong> — объединяет все розетки и оборудование.</li>
+                        <li><strong>Хранилище (NAS)</strong> — готовое решение или самосбор для фото, документов, видео и резервных копий.</li>
+                        <li><strong>Сервер / мини-ПК</strong> — для контейнеров, виртуальных машин, Home Assistant и собственных сервисов. Для дома часто отлично подходят энергоэффективные неттопы: тихие, компактные и почти не греются.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="monitoring-security-backups">
+                    <h2 id="monitoring-security-backups" class="leading-[1.111111] max-md:leading-[1.2]">6. Мониторинг, безопасность и бэкапы</h2>
+                    <ul>
+                        <li><strong>Правило 3-2-1 для важных данных:</strong> RAID в NAS спасает от поломки диска, но не от случайного удаления, шифровальщика или пожара. Храните копию самого ценного в облаке или на внешнем диске вне дома.</li>
+                        <li><strong>Базовые датчики:</strong> недорогой датчик температуры и дыма (а если рядом трубы — и протечки) с уведомлениями на телефон стоит копейки, но даёт спокойствие.</li>
+                        <li><strong>Удалённый доступ:</strong> не пробрасывайте порты админок напрямую в интернет — используйте VPN (например, WireGuard).</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="documentation-and-inventory">
+                    <h2 id="documentation-and-inventory" class="leading-[1.111111] max-md:leading-[1.2]">7. Документация и учёт оборудования</h2>
+                    <p>Пока в шкафу стоят один роутер и NAS, всё легко держать в голове. Но через год-два домашняя инфраструктура обрастает подробностями: жёсткие диски из разных партий с разными сроками гарантии, запасной коммутатор на полке, камеры, комплектующие, купленные лицензии на ПО и регулярные подписки. Когда что-то выходит из строя или нужно прикинуть общую стоимость апгрейда, приходится перерывать почту и коробки от техники.</p>
+                    <img src="../../images/it-asset-tracker-showcase-ru-v1.webp" alt="Два экрана приложения IT Asset Tracker на русском: список оборудования со статусами и карточка устройства с инвентарным номером, стоимостью, расположением и установленным ПО" width="2400" height="1350" class="block w-full h-auto rounded-2xl mb-8" loading="lazy" decoding="async">
+                    <p>Обычно для учёта заводят таблицу в Excel или Google Sheets, а более продвинутые энтузиасты разворачивают self-hosted вики или системы вроде NetBox. Но если не хочется поддерживать отдельный сервер ради учёта и вручную править громоздкие таблицы, можно использовать готовые мобильные и десктопные приложения — например, я для этих задач сделал <a href="https://apps.apple.com/ru/app/it-asset-tracker/id6740620717">IT Asset Tracker</a> под iPhone, iPad и Mac. В нём удобно завести само помещение (указать площадь и выделенную электромощность), привязать к нему всё оборудование с характеристиками, серийными номерами, датами окончания гарантии и стоимостью, а заодно вести список установленного ПО и лицензий. При необходимости всю базу можно быстро выгрузить в тот же CSV.</p>
+                </section>
+
+                <section aria-labelledby="summary">
+                    <h2 id="summary" class="leading-[1.111111] max-md:leading-[1.2]">Итого</h2>
+                    <p>Домашняя серверная не обязана с первого дня выглядеть как дата-центр — вполне нормально начать с малого и постепенно дорабатывать систему под свои задачи. Главное — сразу заложить базовый порядок в питании, охлаждении, кабелях и учёте, тогда обслуживание домашнего железа будет приносить удовольствие, а не головную боль.</p>
+                </section>
+
+                <nav class="mt-12 border-t border-zinc-200 pt-8" aria-label="Навигация по статье">
+                    <a href="../" data-home-link class="inline-flex min-h-11 items-center font-semibold underline underline-offset-4">← Ко всем публикациям</a>
+                </nav>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Руслан Акберов</p>
+        </div>
+    </footer>
+</body>
+</html>
