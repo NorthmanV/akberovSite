@@ -6,6 +6,7 @@ const localizedPage = document.documentElement.dataset.localizedPage;
 const localizedPagePaths = {
     home: '',
     apps: 'apps.html',
+    brainmory: 'brainmory',
     about: 'about.html',
     privacy: 'privacy.html',
     'renovation-costs': 'blog/how-to-track-home-renovation-costs/',
@@ -28,8 +29,11 @@ const pageLanguage = document.documentElement.lang.split('-')[0];
 const getLocalizedPageUrl = (page, language) => {
     const languagePrefix = language === 'en' ? '' : `${language}/`;
     let path = `${languagePrefix}${localizedPagePaths[page]}`;
-    // Directory URLs are served by GitHub Pages; explicit files support local previews.
-    if (siteRoot.protocol === 'file:' && (!path || path.endsWith('/'))) path += 'index.html';
+    // Directory and extensionless URLs are served by GitHub Pages; explicit files support local previews.
+    if (siteRoot.protocol === 'file:') {
+        if (!path || path.endsWith('/')) path += 'index.html';
+        else if (!path.endsWith('.html')) path += '.html';
+    }
     return new URL(path, siteRoot);
 };
 

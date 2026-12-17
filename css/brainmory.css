@@ -1,0 +1,221 @@
+/* Brainmory landing page styles layered cleanly on top of css/style.css */
+:root {
+    --bm-ink: #0b172a;
+    --bm-body: #334155;
+    --bm-muted: #64748b;
+    --bm-ocean: #097cb5;
+    --bm-teal: #168872;
+    --bm-turquoise: #52dcc3;
+    --bm-pill-bg: #e6faf5;
+    --bm-pill-ink: #0f766e;
+    --bm-card-border: rgba(226, 238, 244, 0.92);
+}
+
+html,
+body {
+    overflow-x: clip;
+}
+
+/* Brainmory page layout utilities */
+.overflow-x-clip { overflow-x: clip; }
+.z-0 { z-index: 0; }
+.pointer-events-none { pointer-events: none; }
+.select-none { user-select: none; }
+
+.mx-auto { margin-left: auto; margin-right: auto; }
+.flex-col { flex-direction: column; }
+.text-left { text-align: left; }
+
+.max-w-\[1040px\] { max-width: 1040px; }
+.max-w-\[490px\] { max-width: 490px; }
+.max-w-\[460px\] { max-width: 460px; }
+.max-w-\[440px\] { max-width: 440px; }
+.max-w-\[430px\] { max-width: 430px; }
+
+.px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+.py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+.py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+.py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+.pt-10 { padding-top: 2.5rem; }
+.pb-16 { padding-bottom: 4rem; }
+
+.mt-4 { margin-top: 1rem; }
+.mt-5 { margin-top: 1.25rem; }
+.mt-7 { margin-top: 1.75rem; }
+.mt-16 { margin-top: 4rem; }
+.mt-24 { margin-top: 6rem; }
+.mb-3 { margin-bottom: 0.75rem; }
+
+.gap-3 { gap: 0.75rem; }
+.gap-4 { gap: 1rem; }
+.gap-10 { gap: 2.5rem; }
+.gap-12 { gap: 3rem; }
+
+.grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.rounded-full { border-radius: 9999px; }
+.rounded-\[12px\] { border-radius: 12px; }
+.rounded-\[20px\] { border-radius: 20px; }
+
+.bg-black { background-color: #000000; }
+.bg-mint-soft { background-color: var(--bm-pill-bg); }
+
+.text-white { color: #ffffff; }
+.text-ink { color: var(--bm-ink); }
+.text-body { color: var(--bm-body); }
+.text-muted { color: var(--bm-muted); }
+.text-pill { color: var(--bm-pill-ink); }
+
+.font-medium { font-weight: 500; }
+.font-extrabold { font-weight: 800; }
+
+.text-\[11px\] { font-size: 11px; }
+.text-\[16\.5px\] { font-size: 16.5px; }
+.text-\[17px\] { font-size: 17px; }
+.text-\[20px\] { font-size: 20px; }
+.text-\[24px\] { font-size: 24px; }
+.text-\[28px\] { font-size: 28px; }
+.text-hero { font-size: clamp(1.95rem, 3.6vw, 2.75rem); }
+.text-section { font-size: clamp(1.85rem, 3.3vw, 2.5rem); }
+
+.leading-none { line-height: 1; }
+.leading-\[1\.08\] { line-height: 1.08; }
+.leading-\[1\.12\] { line-height: 1.12; }
+.leading-\[1\.15\] { line-height: 1.15; }
+.leading-\[1\.35\] { line-height: 1.35; }
+.leading-\[1\.6\] { line-height: 1.6; }
+.leading-\[1\.65\] { line-height: 1.65; }
+
+.tracking-\[-0\.03em\] { letter-spacing: -0.03em; }
+.tracking-\[-0\.025em\] { letter-spacing: -0.025em; }
+.tracking-\[-0\.02em\] { letter-spacing: -0.02em; }
+.tracking-\[0\.02em\] { letter-spacing: 0.02em; }
+
+/* Brand icon & App Store CTA */
+.bm-app-icon {
+    width: 78px;
+    height: 78px;
+    border-radius: 18px;
+    box-shadow: 0 12px 26px rgba(3, 76, 117, 0.18);
+    display: block;
+}
+
+.bm-store-btn {
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 10px 24px rgba(11, 23, 42, 0.16);
+}
+
+.bm-store-btn:hover {
+    background-color: #18181b;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(11, 23, 42, 0.22);
+}
+
+.bm-store-btn:active {
+    transform: translateY(0);
+}
+
+/* Stat cards */
+.bm-stat-card {
+    background-color: #ffffff;
+    border: 1px solid var(--bm-card-border);
+    box-shadow: 0 14px 36px rgba(12, 52, 78, 0.11);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bm-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 42px rgba(12, 52, 78, 0.15);
+}
+
+.bm-stat-icon {
+    width: 34px;
+    height: 34px;
+    color: var(--bm-ocean);
+}
+
+/* Asymmetric organic blue-green mist behind the 4 stat cards */
+.bm-asymmetric-glow {
+    inset: -2.25rem -2rem;
+    overflow: visible;
+}
+
+.bm-glow-lobe {
+    position: absolute;
+    border-radius: 9999px;
+    filter: blur(44px);
+    will-change: transform;
+}
+
+.bm-glow-lobe--ocean {
+    top: 0%;
+    left: -14%;
+    width: 72%;
+    height: 48%;
+    background: radial-gradient(ellipse at center, rgba(9, 124, 181, 0.58) 0%, rgba(9, 124, 181, 0) 70%);
+    transform: rotate(-16deg);
+}
+
+.bm-glow-lobe--teal {
+    top: 22%;
+    left: 14%;
+    width: 82%;
+    height: 48%;
+    background: radial-gradient(ellipse at center, rgba(22, 168, 158, 0.50) 0%, rgba(22, 168, 158, 0) 70%);
+    transform: rotate(-22deg);
+}
+
+.bm-glow-lobe--turquoise {
+    bottom: -8%;
+    right: -12%;
+    width: 70%;
+    height: 46%;
+    background: radial-gradient(ellipse at center, rgba(82, 220, 195, 0.62) 0%, rgba(82, 220, 195, 0) 70%);
+    transform: rotate(14deg);
+}
+
+.bm-glow-lobe--accent {
+    bottom: 16%;
+    left: -8%;
+    width: 48%;
+    height: 34%;
+    background: radial-gradient(ellipse at center, rgba(45, 185, 195, 0.34) 0%, rgba(45, 185, 195, 0) 70%);
+    transform: rotate(24deg);
+}
+
+@media (min-width: 640px) {
+    .sm\:px-10 { padding-left: 2.5rem; padding-right: 2.5rem; }
+    .sm\:gap-5 { gap: 1.25rem; }
+    .sm\:translate-y-4 { transform: translateY(1rem); }
+    .bm-stat-card--stagger:hover { transform: translateY(calc(1rem - 3px)); }
+}
+
+@media (min-width: 960px) {
+    .lg\:grid-hero {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+        align-items: start;
+    }
+
+    .lg\:grid-features {
+        grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+        align-items: center;
+    }
+
+    .lg\:pt-14 { padding-top: 3.5rem; }
+    .lg\:pb-20 { padding-bottom: 5rem; }
+    .lg\:mt-6 { margin-top: 1.5rem; }
+    .lg\:-mt-8 { margin-top: -2rem; }
+    .lg\:mt-16 { margin-top: 4rem; }
+    .lg\:mt-32 { margin-top: 8rem; }
+    .lg\:gap-16 { gap: 4rem; }
+    .lg\:justify-self-end { justify-self: end; }
+}
+
+@media (max-width: 959px) {
+    .max-lg\:mx-auto { margin-left: auto; margin-right: auto; }
+    .max-lg\:mt-6 { margin-top: 1.5rem; }
+    .max-lg\:text-center { text-align: center; }
+    .max-lg\:items-center { align-items: center; }
+}
