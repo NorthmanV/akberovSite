@@ -23,13 +23,8 @@ const languageSelectionLabels = {
     fr: (name) => `Choisir la langue, ${name} sélectionné`,
     it: (name) => `Scegli la lingua, ${name} selezionato`,
 };
-const isLocalizedPage = Object.keys(localizedPagePaths).includes(localizedPage);
-const isLocalizedHome = localizedPage === 'home';
-const pageLanguage = document.documentElement.lang.split('-')[0];
-
-const getLocalizedPageUrl = (page, language) => {
-    const languagePrefix = language === 'en' ? '' : `${language}/`;
-    let path = `${languagePrefix}${localizedPagePaths[page]}`;
+const resolveSiteUrl = (rawPath) => {
+    let path = rawPath.replace(/^\/+/, '');
     // Directory and extensionless URLs are served by GitHub Pages; explicit files support local previews.
     if (siteRoot.protocol === 'file:') {
         if (!path || path.endsWith('/')) path += 'index.html';
@@ -38,8 +33,43 @@ const getLocalizedPageUrl = (page, language) => {
     return new URL(path, siteRoot);
 };
 
+const getAlternatePagePaths = () => {
+    const paths = {};
+    document.querySelectorAll('link[rel="alternate"][hreflang][href]').forEach((link) => {
+        const language = link.getAttribute('hreflang').toLowerCase().split('-')[0];
+        if (!supportedLanguages.includes(language)) return;
+
+        try {
+            const alternateUrl = new URL(link.getAttribute('href'), window.location.href);
+            paths[language] = alternateUrl.pathname.replace(/^\/+/, '');
+        } catch {
+            // Ignore malformed alternate links.
+        }
+    });
+    return paths;
+};
+
+const alternatePagePaths = getAlternatePagePaths();
+const hasKnownLocalizedPage = Object.keys(localizedPagePaths).includes(localizedPage);
+const hasAlternateLanguages = Object.keys(alternatePagePaths).length > 1;
+const isLocalizedPage = hasKnownLocalizedPage || hasAlternateLanguages;
+const isLocalizedHome = localizedPage === 'home';
+const pageLanguage = document.documentElement.lang.split('-')[0];
+
+const getLocalizedPageUrl = (page, language) => {
+    const languagePrefix = language === 'en' ? '' : `${language}/`;
+    return resolveSiteUrl(`${languagePrefix}${localizedPagePaths[page]}`);
+};
+
 const getPageDestination = (language) => {
-    const destination = getLocalizedPageUrl(localizedPage, language);
+    let destination = null;
+    if (Object.prototype.hasOwnProperty.call(alternatePagePaths, language)) {
+        destination = resolveSiteUrl(alternatePagePaths[language]);
+    } else if (hasKnownLocalizedPage) {
+        destination = getLocalizedPageUrl(localizedPage, language);
+    }
+    if (!destination) return null;
+
     destination.search = window.location.search;
     destination.hash = window.location.hash;
     return destination;
@@ -82,7 +112,8 @@ const savePreferredLanguage = (language) => {
 // Only the English home is an automatic entry point. Localized URLs stay explicit.
 if (isLocalizedHome && pageLanguage === 'en') {
     const preferredLanguage = getPreferredLanguage();
-    if (preferredLanguage !== 'en') window.location.replace(getPageDestination(preferredLanguage).href);
+    const destination = preferredLanguage === 'en' ? null : getPageDestination(preferredLanguage);
+    if (destination) window.location.replace(destination.href);
 }
 
 document.querySelectorAll('[data-language-selector]').forEach((selector) => {
@@ -127,6 +158,7 @@ document.querySelectorAll('[data-language-selector]').forEach((selector) => {
         if (!isLocalizedPage || language === pageLanguage) return;
 
         const destination = getPageDestination(language);
+        if (!destination) return;
         destination.searchParams.delete('lang');
         if (!isPreferenceSaved) destination.searchParams.set('lang', language);
         window.location.assign(destination.href);
