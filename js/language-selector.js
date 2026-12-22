@@ -13,6 +13,7 @@ const localizedPagePaths = {
     'couples-year-in-review': 'blog/year-in-review-for-couples',
     'replace-infinite-scrolling': 'blog/replace-infinite-scrolling',
     'home-server-room-checklist': 'blog/home-server-room-checklist',
+    'hidden-renovation-costs': 'blog/hidden-renovation-costs',
 };
 const languageSelectionLabels = {
     en: (name) => `Choose language, ${name} selected`,
