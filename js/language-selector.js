@@ -14,6 +14,7 @@ const localizedPagePaths = {
     'replace-infinite-scrolling': 'blog/replace-infinite-scrolling',
     'home-server-room-checklist': 'blog/home-server-room-checklist',
     'hidden-renovation-costs': 'blog/hidden-renovation-costs',
+    'private-relationship-archive': 'blog/private-relationship-archive',
 };
 const languageSelectionLabels = {
     en: (name) => `Choose language, ${name} selected`,
