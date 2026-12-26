@@ -15,6 +15,7 @@ const localizedPagePaths = {
     'home-server-room-checklist': 'blog/home-server-room-checklist',
     'hidden-renovation-costs': 'blog/hidden-renovation-costs',
     'private-relationship-archive': 'blog/private-relationship-archive',
+    'how-working-memory-works': 'blog/how-working-memory-works',
 };
 const languageSelectionLabels = {
     en: (name) => `Choose language, ${name} selected`,
